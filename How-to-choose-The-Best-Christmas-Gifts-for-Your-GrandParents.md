@@ -1,5 +1,4 @@
-&nbsp;
-
+![Christmas gifts for grandparents](http://entergifttoday.com/wp-content/uploads/2017/06/What-to-Get-Your-Mom-for-Christmas-680x350.jpg)
 Grandparents are a priceless gift to us. Our mission is to make sure that they know it! Gifts for grandparents are very important indeed. Who can make us feel as special as Grandma can? Who will drop everything to be with us at our beckon call like Granddad?
 
 For Grandmother there is a unique selection of fine jewelry for Grandmother's jewelry box. You can find them in your local store easily.
