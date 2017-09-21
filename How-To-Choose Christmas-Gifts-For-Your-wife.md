@@ -1,3 +1,5 @@
+![christmas gifts for your wife](http://entergifttoday.com/wp-content/uploads/2017/05/sweet-christmas-gifts-for-girlfriend-680x350.jpg)
+
 Gift ideas for wife are about some good ideas about the beautiful and surprising gift which you have to give as a special present for your lovely wife. There are many options for the Christmas gift ideas, and you have to realize that you have to make a good plan for when you are about to give the gift so your wife will feel so surprise.
 
 <strong>Thinking about Christmas Gift Ideas for Wife</strong>
